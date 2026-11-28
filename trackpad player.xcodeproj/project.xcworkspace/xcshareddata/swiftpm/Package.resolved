@@ -1,0 +1,15 @@
+{
+  "originHash" : "0b85f089bb8028abcd1537092cf69c6247aad1eae2a3dbc2631f06facf0a8360",
+  "pins" : [
+    {
+      "identity" : "flowstacks",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/johnpatrickmorgan/FlowStacks.git",
+      "state" : {
+        "revision" : "7b6438fef0d403c71aadf7ae41565bf4647e4af4",
+        "version" : "0.10.12"
+      }
+    }
+  ],
+  "version" : 3
+}
